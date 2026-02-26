@@ -4,7 +4,7 @@
 <head>
     <title>Tambah Data Mahasiswa</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
-      <style>
+<style>
 body {
     background-image: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.2)),
     url('/prak_web2/asset/bg.jpg');

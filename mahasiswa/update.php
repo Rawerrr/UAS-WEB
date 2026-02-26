@@ -1,8 +1,11 @@
 <?php
+error_reporting(E_ALL);
+ini_set('display_errors', 1);
 require '../koneksi.php';
 
+
 $sql = "UPDATE mahasiswa 
-        SET NIM=:nim, NAMA=:nama, ALAMAT=:alamat
+        SET NIM=:nim, NAMA=:nama, ALAMAT=:alamat, NO_HP=:no_hp
         WHERE NIM=:nim_lama";
 
 $stmt = $con->prepare($sql);

@@ -1,4 +1,8 @@
 <?php
+error_reporting(E_ALL);
+ini_set('display_errors', 1);
+require '../koneksi.php';
+
 require '../koneksi.php';
 
 $id = $_GET['id'];
@@ -26,7 +30,7 @@ Alamat :
 <textarea name="alamat" class="form-control"><?= $data['ALAMAT']; ?></textarea><br>
 
 No HP :
-<textarea name="no-hp" class="form-control"><?= $data['NO_HP']; ?></textarea><br>
+<textarea name="no_hp" class="form-control"><?= $data['NO_HP']; ?></textarea><br>
 
 <button type="submit" class="btn btn-primary">Update</button>
 
